@@ -1,1 +1,1 @@
-Please visit https://jdmp.org for details
+Please visit https://jdmp.org for more info.
